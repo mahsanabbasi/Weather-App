@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ Weather App</h1>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Error -->
+    <p id="errorMsg" class="error hidden">City not found. Try again!</p>
+
+    <!-- Current Weather -->
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="cityName"></h2>
+      <p id="date"></p>
+      <img id="weatherIcon" src="" alt="weather icon">
+      <h3 id="temp"></h3>
+      <p id="condition"></p>
+      <div class="details">
+        <span id="humidity">💧 Humidity: </span>
+        <span id="wind">💨 Wind: </span>
+      </div>
+    </div>
+
+    <!-- 5 Day Forecast -->
+    <div id="forecastContainer" class="forecast hidden">
+      <h3>5-Day Forecast</h3>
+      <div id="forecastCards"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
